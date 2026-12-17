@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>电视剧 - 腾讯视频（改进后 P02）</title>
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body data-page="category">
+
+<header class="topbar">
+  <div class="rail-head">
+    <a class="brand" href="index.html"><span class="mark">▶</span>腾讯视频</a>
+  </div>
+  <a class="home-btn" href="index.html" title="返回首页">
+    <svg viewBox="0 0 24 24"><path d="M12 3 2 12h3v9h6v-6h2v6h6v-9h3z"/></svg>
+    首页
+  </a>
+  <div class="search">
+    <div class="box">
+      <input type="text" placeholder="搜索你想看的剧集、电影、演员">
+      <span class="scope">全站 ▾</span>
+      <button class="go">🔍</button>
+    </div>
+    <div class="hot">
+      <h4>搜索热词</h4>
+      <div class="words">
+        <a href="#genre=古装">古装爱情</a>
+        <a href="detail.html?id=w6">伟大的长征</a>
+        <a href="#genre=悬疑">悬疑刑侦</a>
+        <a href="#genre=都市">都市职场</a>
+      </div>
+    </div>
+  </div>
+  <div class="utools">
+    <a class="u vip" href="#"><i>V</i>会员中心</a>
+    <a class="u" href="#"><i>🕘</i>观看历史</a>
+    <button class="btn-login">登录</button>
+  </div>
+</header>
+
+<div class="shell">
+
+  <aside class="sidenav">
+    <div class="nav-group">
+      <div class="glabel">内容</div>
+      <div class="nav-item is-current"><a href="category.html"><i>▣</i>电视剧</a></div>
+      <div class="nav-item"><a href="#"><i>◎</i>电影</a></div>
+      <div class="nav-item"><a href="#"><i>◕</i>综艺</a></div>
+      <div class="nav-item"><a href="#"><i>✦</i>动漫</a></div>
+    </div>
+    <div class="nav-group">
+      <div class="glabel">更多频道</div>
+      <div class="nav-item"><a href="#"><i>▤</i>纪录片</a></div>
+      <div class="nav-item"><a href="#"><i>▶</i>短剧</a></div>
+      <div class="nav-item has-sub">
+        <a href="#"><i>☺</i>少儿<span class="chev">▶</span></a>
+        <div class="flyout">
+          <div class="ftitle">少儿（二级频道）</div>
+          <a href="#">动画片<span class="tag">3-6 岁</span></a>
+          <a href="#">儿歌故事<span class="tag">0-3 岁</span></a>
+          <a href="#">益智启蒙<span class="tag">6-9 岁</span></a>
+        </div>
+      </div>
+      <div class="nav-item has-sub">
+        <a href="#"><i>◍</i>体育赛事<span class="chev">▶</span></a>
+        <div class="flyout">
+          <div class="ftitle">体育赛事（二级频道）</div>
+          <a href="#">NBA<span class="tag">热门</span></a>
+          <a href="#">F1 赛车<span class="tag">赛程</span></a>
+          <a href="#">网球</a>
+          <a href="#">中超</a>
+          <a href="#">电竞</a>
+        </div>
+      </div>
+    </div>
+    <div class="nav-group">
+      <div class="glabel">我的</div>
+      <div class="nav-item"><a href="#"><i>🕘</i>观看历史</a></div>
+      <div class="nav-item"><a href="#"><i>★</i>我的收藏</a></div>
+    </div>
+  </aside>
+
+  <main class="content">
+
+    <!-- 面包屑：分类页也显示定位路径 -->
+    <nav class="breadcrumb">
+      <a href="index.html" class="home-ico">🏠 首页</a>
+      <span class="sep">›</span>
+      <span class="here">电视剧</span>
+    </nav>
+
+    <div class="page-head">
+      <h1>电视剧</h1>
+    </div>
+
+    <!-- 当前层级路径 -->
+    <div class="hier" id="hier"></div>
+
+    <!-- 分面筛选（全部默认展开） -->
+    <div class="facets" id="facets"></div>
+
+    <!-- 已选条件汇总 -->
+    <div class="applied" id="applied"></div>
+
+    <!-- 结果数 / 排序 -->
+    <div class="result-bar">
+      <span class="cnt" id="resultCount"></span>
+      <div class="sort-tabs" id="sortTabs">
+        <button data-sort="hot" class="is-on">最热</button>
+        <button data-sort="new">最新上架</button>
+        <button data-sort="score">高分好评</button>
+      </div>
+    </div>
+
+    <div class="cards" id="catGrid"></div>
+    <div class="empty" id="emptyState" style="display:none"></div>
+
+  </main>
+</div>
+
+<script src="assets/data.js"></script>
+<script src="assets/app.js"></script>
+</body>
+</html>

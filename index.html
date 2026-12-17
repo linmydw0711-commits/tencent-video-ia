@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>腾讯视频 - 首页（改进后 P01）</title>
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body data-page="home">
+
+<!-- ===================== 顶部全局导航 =====================
+     改进：频道入口不再在此重复；logo 旁新增文字化「首页」入口 -->
+<header class="topbar">
+  <div class="rail-head">
+    <a class="brand" href="index.html"><span class="mark">▶</span>腾讯视频</a>
+  </div>
+
+  <a class="home-btn is-current" href="index.html" title="返回首页">
+    <svg viewBox="0 0 24 24"><path d="M12 3 2 12h3v9h6v-6h2v6h6v-9h3z"/></svg>
+    首页
+  </a>
+
+  <div class="search">
+    <div class="box">
+      <input type="text" placeholder="搜索你想看的剧集、电影、演员">
+      <span class="scope">全站 ▾</span>
+      <button class="go">🔍</button>
+    </div>
+    <div class="hot">
+      <h4>搜索热词</h4>
+      <div class="words">
+        <a href="category.html#type=电视剧&genre=古装">古装爱情</a>
+        <a href="detail.html?id=w6">伟大的长征</a>
+        <a href="category.html#type=电视剧&genre=悬疑">悬疑刑侦</a>
+        <a href="detail.html?id=w3">庶女</a>
+        <a href="category.html#type=电视剧&genre=都市">都市职场</a>
+      </div>
+    </div>
+  </div>
+
+  <div class="utools">
+    <a class="u vip" href="#"><i>V</i>会员中心</a>
+    <a class="u" href="#"><i>🕘</i>观看历史</a>
+    <button class="btn-login">登录</button>
+  </div>
+</header>
+
+<div class="shell">
+
+  <!-- ===================== 左侧分组导航 =====================
+       改进：12 个平铺入口 → 3 组 10 个；NBA / 短剧 / 传奇游戏库等
+       过细粒度入口下沉为二级菜单 -->
+  <aside class="sidenav">
+    <div class="nav-group">
+      <div class="glabel">内容</div>
+      <div class="nav-item"><a href="category.html"><i>▣</i>电视剧</a></div>
+      <div class="nav-item"><a href="#"><i>◎</i>电影</a></div>
+      <div class="nav-item"><a href="#"><i>◕</i>综艺</a></div>
+      <div class="nav-item"><a href="#"><i>✦</i>动漫</a></div>
+    </div>
+
+    <div class="nav-group">
+      <div class="glabel">更多频道</div>
+      <div class="nav-item"><a href="#"><i>▤</i>纪录片</a></div>
+      <div class="nav-item"><a href="#"><i>▶</i>短剧</a></div>
+      <div class="nav-item has-sub">
+        <a href="#"><i>☺</i>少儿<span class="chev">▶</span></a>
+        <div class="flyout">
+          <div class="ftitle">少儿（二级频道）</div>
+          <a href="#">动画片<span class="tag">3-6 岁</span></a>
+          <a href="#">儿歌故事<span class="tag">0-3 岁</span></a>
+          <a href="#">益智启蒙<span class="tag">6-9 岁</span></a>
+        </div>
+      </div>
+      <div class="nav-item has-sub">
+        <a href="#"><i>◍</i>体育赛事<span class="chev">▶</span></a>
+        <div class="flyout">
+          <div class="ftitle">体育赛事（二级频道）</div>
+          <a href="#">NBA<span class="tag">热门</span></a>
+          <a href="#">F1 赛车<span class="tag">赛程</span></a>
+          <a href="#">网球</a>
+          <a href="#">中超</a>
+          <a href="#">电竞</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="nav-group">
+      <div class="glabel">我的</div>
+      <div class="nav-item"><a href="#"><i>🕘</i>观看历史</a></div>
+      <div class="nav-item"><a href="#"><i>★</i>我的收藏</a></div>
+    </div>
+
+  </aside>
+
+  <!-- ===================== 内容区 ===================== -->
+  <main class="content">
+
+    <!-- Hero 轮播 -->
+    <section class="hero" id="hero">
+      <div class="h-copy">
+        <span class="h-kicker" id="heroKicker"></span>
+        <h1 id="heroTitle"></h1>
+        <p class="h-sub" id="heroSub"></p>
+        <div class="h-meta">
+          <span class="sc" id="heroScore"></span>
+          <span id="heroMeta"></span>
+        </div>
+        <div class="h-actions">
+          <a class="btn-play" id="heroPlay">▶ 立即播放</a>
+          <a class="btn-ghost-round" href="category.html">≡ 查看片单</a>
+        </div>
+      </div>
+      <button class="h-nav r" id="heroNext">›</button>
+      <div class="h-dots" id="heroDots"></div>
+      <div class="h-thumbs" id="heroThumbs"></div>
+    </section>
+
+    <!-- 内容标签 + 卡片 -->
+    <section class="section">
+      <div class="section-head">
+        <h2>重磅热播</h2>
+        <div class="ctabs" id="homeTabs">
+          <span class="label-sk">排序</span>
+          <button data-key="all" class="is-on">全部</button>
+          <button data-key="hot">热播榜</button>
+          <button data-key="new">新剧首发</button>
+          <button data-key="score">口碑高分</button>
+        </div>
+      </div>
+      <div class="cards" id="homeGrid"></div>
+    </section>
+
+    <!-- 页脚站点地图：用分层面板强化用户对信息架构的整体感知 -->
+    <footer class="site-footer">
+      <div class="col">
+        <h4>内容频道</h4>
+        <a href="category.html">电视剧</a>
+        <a href="category.html#type=电视剧&genre=古装">　└ 古装</a>
+        <a href="category.html#type=电视剧&genre=悬疑">　└ 悬疑</a>
+        <a href="#">电影</a>
+        <a href="#">综艺</a>
+        <a href="#">动漫</a>
+      </div>
+      <div class="col">
+        <h4>专区</h4>
+        <a href="#">纪录片</a>
+        <a href="#">短剧</a>
+        <a href="#">少儿</a>
+        <a href="#">　└ 动画片</a>
+        <a href="#">体育赛事</a>
+        <a href="#">　└ NBA / F1 / 网球</a>
+      </div>
+      <div class="col">
+        <h4>我的</h4>
+        <a href="#">观看历史</a>
+        <a href="#">我的收藏</a>
+        <a href="#">会员中心</a>
+        <a href="#">下载客户端</a>
+      </div>
+      <div class="col">
+        <h4>关于</h4>
+        <a href="#">帮助中心</a>
+        <a href="#">意见反馈</a>
+        <a href="#">隐私政策</a>
+      </div>
+    </footer>
+    <div class="copyright">
+      <span>信息架构设计与实践 · 个人作业三（改版演示）</span>
+    </div>
+
+  </main>
+</div>
+
+<script src="assets/data.js"></script>
+<script src="assets/app.js"></script>
+</body>
+</html>

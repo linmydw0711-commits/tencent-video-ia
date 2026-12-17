@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>伟大的长征 - 腾讯视频（改进后 P03）</title>
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body data-page="detail">
+
+<header class="topbar">
+  <div class="rail-head">
+    <a class="brand" href="index.html"><span class="mark">▶</span>腾讯视频</a>
+  </div>
+  <a class="home-btn" href="index.html" title="返回首页">
+    <svg viewBox="0 0 24 24"><path d="M12 3 2 12h3v9h6v-6h2v6h6v-9h3z"/></svg>
+    首页
+  </a>
+  <div class="search">
+    <div class="box">
+      <input type="text" placeholder="搜索你想看的剧集、电影、演员">
+      <span class="scope">全站 ▾</span>
+      <button class="go">🔍</button>
+    </div>
+    <div class="hot">
+      <h4>搜索热词</h4>
+      <div class="words">
+        <a href="category.html#genre=古装">古装爱情</a>
+        <a href="category.html#genre=悬疑">悬疑刑侦</a>
+        <a href="category.html#genre=军旅">军旅战争</a>
+      </div>
+    </div>
+  </div>
+  <div class="utools">
+    <a class="u vip" href="#"><i>V</i>会员中心</a>
+    <a class="u" href="#"><i>🕘</i>观看历史</a>
+    <button class="btn-login">登录</button>
+  </div>
+</header>
+
+<!-- 滚动后出现的吸顶返回条：随时可回上一级 -->
+<div class="sticky-nav" id="stickyNav">
+  <span class="title" id="stickyTitle"></span>
+  <span class="mini-crumb" id="stickyCrumb"></span>
+  <span class="spacer"></span>
+  <a class="back-up" id="stickyBack" href="#"></a>
+</div>
+
+<div class="shell">
+
+  <aside class="sidenav">
+    <div class="nav-group">
+      <div class="glabel">内容</div>
+      <div class="nav-item is-current"><a href="category.html"><i>▣</i>电视剧</a></div>
+      <div class="nav-item"><a href="#"><i>◎</i>电影</a></div>
+      <div class="nav-item"><a href="#"><i>◕</i>综艺</a></div>
+      <div class="nav-item"><a href="#"><i>✦</i>动漫</a></div>
+    </div>
+    <div class="nav-group">
+      <div class="glabel">更多频道</div>
+      <div class="nav-item"><a href="#"><i>▤</i>纪录片</a></div>
+      <div class="nav-item"><a href="#"><i>▶</i>短剧</a></div>
+      <div class="nav-item has-sub">
+        <a href="#"><i>☺</i>少儿<span class="chev">▶</span></a>
+        <div class="flyout">
+          <div class="ftitle">少儿（二级频道）</div>
+          <a href="#">动画片<span class="tag">3-6 岁</span></a>
+          <a href="#">儿歌故事<span class="tag">0-3 岁</span></a>
+          <a href="#">益智启蒙<span class="tag">6-9 岁</span></a>
+        </div>
+      </div>
+      <div class="nav-item has-sub">
+        <a href="#"><i>◍</i>体育赛事<span class="chev">▶</span></a>
+        <div class="flyout">
+          <div class="ftitle">体育赛事（二级频道）</div>
+          <a href="#">NBA<span class="tag">热门</span></a>
+          <a href="#">F1 赛车<span class="tag">赛程</span></a>
+          <a href="#">网球</a>
+          <a href="#">中超</a>
+          <a href="#">电竞</a>
+        </div>
+      </div>
+    </div>
+    <div class="nav-group">
+      <div class="glabel">我的</div>
+      <div class="nav-item"><a href="#"><i>🕘</i>观看历史</a></div>
+      <div class="nav-item"><a href="#"><i>★</i>我的收藏</a></div>
+    </div>
+  </aside>
+
+  <main class="content">
+
+    <!-- 面包屑 + 返回上级 -->
+    <div class="crumb-bar">
+      <nav class="breadcrumb" style="margin:0">
+        <a href="index.html" class="home-ico">🏠 首页</a>
+        <span class="sep">›</span>
+        <a id="bcType" href="#">电视剧</a>
+        <span class="sep">›</span>
+        <a id="bcGenre" href="#">军旅</a>
+        <span class="sep">›</span>
+        <span class="bc-last" id="bcLast">
+          <span class="here" id="bcHere">伟大的长征</span>
+          <button class="more-sib" id="sibToggle" title="切换同题材作品">▼</button>
+          <div class="sib" id="sibList"></div>
+        </span>
+      </nav>
+      <a class="back-up" id="backUp" href="#"></a>
+      <span class="keep" id="keepHint"></span>
+    </div>
+
+    <div class="detail-grid">
+
+      <!-- 左：播放器 + 演员 + 相关推荐 -->
+      <div>
+        <div class="player">
+          <span class="danmu" style="left:44px;top:60px">毛爷爷长征时太难了！前无古人，后无来者</span>
+          <span class="danmu" style="left:560px;top:60px;animation-delay:-4s">这个平台也有 真好🥰</span>
+          <span class="danmu" style="left:300px;top:104px;color:#ffd7a8;animation-delay:-2s">长征路上的人</span>
+          <span class="danmu" style="left:620px;top:104px;animation-delay:-8s">一下子 4 集 真过瘾</span>
+          <span class="danmu" style="left:200px;top:150px;color:#ffd7a8;animation-delay:-6s">故事精彩纷呈，弹幕注入灵魂</span>
+          <span class="danmu" style="left:600px;top:150px;animation-delay:-11s">我在昆明打卡</span>
+          <button class="center-play">▶</button>
+          <div class="bar">
+            <span>▶</span>
+            <div class="progress"><i></i></div>
+            <span>1:32 / 45:20</span>
+            <span>超清 ▾</span>
+            <span>弹幕 开</span>
+            <span>⛶</span>
+          </div>
+        </div>
+
+        <div class="actors">
+          <h3>本剧演员 <a href="#">全部演员 ›</a></h3>
+          <div class="actor-row" id="dActorRow"></div>
+        </div>
+
+        <div class="related">
+          <div class="section-head">
+            <h2>相关推荐</h2>
+          </div>
+          <div class="cards" id="relatedGrid"></div>
+        </div>
+      </div>
+
+      <!-- 右：信息卡 + 选集 -->
+      <aside class="info-card">
+        <h2 id="dTitle"></h2>
+        <div class="facts" id="dFacts"></div>
+        <div class="score-row">
+          <span class="sc" id="dScore"></span>
+          <span class="heat" id="dHeat"></span>
+        </div>
+        <div class="desc">
+          <div id="dDesc" class="fold"></div>
+          <button id="descToggle">展开 ›</button>
+        </div>
+
+        <div class="eps-head">
+          <span class="on">选集</span>
+          <span class="other">相关推荐</span>
+        </div>
+        <div class="eps-range">
+          <button class="is-on" data-start="1">1-15</button>
+          <button data-start="16">16-30</button>
+          <button data-start="31">31-45</button>
+          <button data-start="46">46-60</button>
+        </div>
+        <div class="eps-list" id="epsList"></div>
+        <div style="font-size:11.5px;color:var(--muted);margin-top:12px" id="dTotal"></div>
+      </aside>
+
+    </div>
+
+    <footer class="site-footer">
+      <div class="col">
+        <h4>内容频道</h4>
+        <a href="category.html">电视剧</a>
+        <a href="category.html#type=电视剧&genre=古装">　└ 古装</a>
+        <a href="category.html#type=电视剧&genre=悬疑">　└ 悬疑</a>
+        <a href="category.html#type=电视剧&genre=军旅">　└ 军旅</a>
+        <a href="#">电影</a>
+      </div>
+      <div class="col">
+        <h4>专区</h4>
+        <a href="#">纪录片</a>
+        <a href="#">短剧</a>
+        <a href="#">少儿</a>
+        <a href="#">体育赛事</a>
+      </div>
+      <div class="col">
+        <h4>我的</h4>
+        <a href="#">观看历史</a>
+        <a href="#">我的收藏</a>
+        <a href="#">会员中心</a>
+      </div>
+      <div class="col">
+        <h4>关于</h4>
+        <a href="#">帮助中心</a>
+        <a href="#">意见反馈</a>
+        <a href="#">隐私政策</a>
+      </div>
+    </footer>
+    <div class="copyright">
+      <span>信息架构设计与实践 · 个人作业三（改版演示）</span>
+    </div>
+
+  </main>
+</div>
+
+<script src="assets/data.js"></script>
+<script src="assets/app.js"></script>
+</body>
+</html>
